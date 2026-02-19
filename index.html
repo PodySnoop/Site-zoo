@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bienvenue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Barre de navigation -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <a href="index.html">Bienvenue</a>
+    </div>
+    <div class="nav-right">
+      <a href="chien.html">Mon chien</a>
+      <a href="#Footer">Footer</a>
+      <a href="#tigre">Tigre</a>
+      <a href="#suricate">Suricate</a>
+      <a href="#girafe">Girafe</a>
+    </div>
+  </nav>
+
+  <!-- Contenu principal -->
+  <main>
+
+    <!-- Carrousel avec bouton -->
+
+  <div class="carousel-container">
+      <div id="carousel" class="carousel">
+        <div class="carousel-track">
+          <div class="carousel-slide">
+            <img src="potame.jpg" alt="Photo 1">
+            <div class="slide-text">Nola (7 mois) et sa maman Isaya</div>
+          </div>
+          <div class="carousel-slide">
+            <img src="potame2.jpg" alt="Photo 2">
+            <div class="slide-text">Rambo et Isaac</div>
+          </div>
+          <div class="carousel-slide">
+            <img src="potame3.jpg" alt="Photo 3">
+            <div class="slide-text">Eric (4ans)</div>
+          </div>
+        </div>
+        <button class="prev">←</button>
+        <button class="next">→</button>
+      </div>
+
+      <div class="carousel-overlay">
+        <button id="show-carousel">Cliquez moi</button>
+      </div>
+      <button id="centralButton">Cliquez moi</button>
+      <div id="welcomeMessage" class="hidden">Venez vite les rencontrer ! </div>
+      </div>
+
+    <!-- Section animaux -->
+    <section class="content">
+
+      <!-- Bloc 1 : Tigre -->
+      <div class="block row" id="tigre">
+        <div class="icon">
+          <a href="#tigre"><img src="tiger-icon.png" alt="Tigre" class="icon-img"></a>
+        </div>
+        <div class="text">
+          <p>Après l'accouplement puis 3 à 4 mois de gestation, la femelle met au monde 2 à 3 petits très faibles à la naissance. La mère leur apprendra la chasse pendant une année.</p>
+        </div>
+        <div class="image">
+          <img src="tigresse-et-ses-petits-min.jpg" alt="Photo tigre">
+        </div>
+      </div>
+
+      <!-- Bloc 2 : Suricate -->
+      <div class="block row reverse" id="suricate">
+        <div class="icon">
+          <a href="#suricate"><img src="suricate-icon.png" alt="Suricate" class="icon-img"></a>
+        </div>
+        <div class="image">
+          <img src="suricate.jpg" alt="Photo suricate">
+        </div>
+        <div class="text">
+          <p>C'est essentiellement le couple dominant qui se reproduit, les autres membres du clan familial ayant vocation à les aider à élever les petits à l'image des autres femelles qui produisent du lait pour nourrir les 2 à 7 petits qui verront le jour après une gestation de 11 semaines.</p>
+        </div>
+      </div>
+
+      <!-- Bloc 3 : Girafe -->
+      <div class="block row" id="girafe">
+        <div class="icon">
+          <a href="#girafe"><img src="girafe-icon.png" alt="Girafe" class="icon-img"></a>
+        </div>
+        <div class="text">
+          <p>Le mâle dominant s'accouple avec les femelles sur son territoire. Après 16 mois de gestation la femelle donne naissance à un petit girafon qu'elle va allaiter pendant 13 mois.</p>
+        </div>
+        <div class="image">
+          <img src="Girafe.jpg" alt="Photo girafe">
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="left">Par Iris Clavier</div>
+      <div class="right">Créé le 14 août 2025</div>
+    </div>
+    <div class="copyright">© 2025 Iris — Tous droits réservés</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+// Affiche un message quand on clique sur le bouton central
+document.getElementById("centralButton").addEventListener("click", () => {
+  alert("Bienvenue sur le site d'Iris !");
+});
+
+// Initialise le carrousel une fois que le DOM est chargé
+document.addEventListener("DOMContentLoaded", () => {
+  const centralButton = document.getElementById("centralButton");
+  const carouselContainer = document.querySelector(".carousel-container");
+  const track = document.querySelector(".carousel-track");
+  const prev = document.querySelector(".prev");
+  const next = document.querySelector(".next");
+
+  let index = 0;
+
+  // Quand on clique sur le bouton "Clique moi"
+  centralButton.addEventListener("click", () => {
+    alert("Bienvenue sur le site d'Iris !");
+    carouselContainer.classList.remove("hidden");
+  });
+
+  // Flèche suivante
+  next.addEventListener("click", () => {
+    index = (index + 1) % track.children.length;
+    track.style.transform = `translateX(-${index * 100}%)`;
+  });
+
+  // Flèche précédente
+  prev.addEventListener("click", () => {
+    index = (index - 1 + track.children.length) % track.children.length;
+    track.style.transform = `translateX(-${index * 100}%)`;
+  });
+
+  // Ajustement au redimensionnement
+  window.addEventListener("resize", () => {
+    track.style.transform = `translateX(-${index * 100}%)`;
+  });
+});

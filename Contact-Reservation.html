@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Réservation</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      padding: 0;
+      margin: 0;
+    }
+
+    .contact-container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .contact-form {
+      background-color: #fff;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      margin-bottom: 40px;
+    }
+
+    .contact-form h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #064a25;
+      font-size: 2em;
+    }
+
+    .contact-form label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: 2px solid #ddd;
+      border-radius: 6px;
+      font-size: 16px;
+      transition: border-color 0.3s;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: #064a25;
+      outline: none;
+      box-shadow: 0 0 5px rgba(6, 74, 37, 0.3);
+    }
+
+    .contact-form button {
+      padding: 14px 20px;
+      font-size: 16px;
+      font-weight: 600;
+      width: 100%;
+      background-color: #064a25;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .contact-form button:hover {
+      background-color: #05381d;
+    }
+  </style>
+</head>
+<body>
+  <!-- Barre de navigation -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <a href="index.html">Bienvenue</a>
+    </div>
+    <div class="nav-right">
+      <a href="chien.html">Mon chien</a>
+      <a href="#footer">Footer</a>
+      <a href="index.html#tigre">Tigre</a>
+      <a href="index.html#suricate">Suricate</a>
+      <a href="index.html#girafe">Girafe</a>
+    </div>
+  </nav>
+
+  <main class="contact-container">
+    <div class="contact-form">
+      <h2>Contact & Réservation</h2>
+      <form action="traitement.php" method="POST">
+        <label for="name">Nom :</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="date">Date de réservation :</label>
+        <input type="date" id="date" name="date">
+
+        <label for="message">Message :</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Envoyer la demande</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="left">Par Iris Clavier</div>
+      <div class="right">Créé le 14 août 2025</div>
+    </div>
+    <div class="copyright"> 2025 Iris — Tous droits réservés</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
